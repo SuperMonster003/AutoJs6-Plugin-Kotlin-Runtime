@@ -156,4 +156,13 @@
         <location file="src/main/res/mipmap-night/ic_launcher.png" />
     </issue>
 
+    <!-- Icon Studio keeps explicit light/dark system foregrounds for independent editing.
+         The maintainer currently uses the same colored Kotlin artwork in both themes. -->
+    <issue
+        id="IconDuplicatesConfig"
+        message="The ic_icon_studio_application_foreground.png icon has identical contents in the following configuration folders: mipmap-night, mipmap">
+        <location file="src/main/res/mipmap/ic_icon_studio_application_foreground.png" />
+        <location file="src/main/res/mipmap-night/ic_icon_studio_application_foreground.png" />
+    </issue>
+
 </issues>

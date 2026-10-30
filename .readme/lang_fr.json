@@ -30,6 +30,7 @@
   "h3_usage": "Exemple d'utilisation",
   "p_usage_intro": "Un exemple minimal prêt à l'emploi démontrant les quatre capacités hôte actuelles",
   "p_usage_note": "`console().log/error` est diffusé ligne par ligne pendant l'exécution du script ; `sleep` est rapidement interrompu par une action d'arrêt. Plus d'exemples dans le répertoire [samples]({{ samples_url }}) : test de capacités `m5-capabilities.kt`, démonstration d'annulation `m6-cancellation.kt` et exemple de coroutines `coroutines.kt`.",
+  "p_editor_completion": "Complétion dans l'éditeur: à partir du `protocol/jvm-source-api.aar` figé de ce plugin (JVM Entry API 2), le plugin Ace Editor intègre la complétion de `AutoJsJvmEntry`, `JvmScriptContext` et des autres types, 6 types et 13 méthodes (Entry API 2 n'a ni `args()` ni `clipboard()`). Avec d'autres IDE, ajoutez le `classes.jar` de cet AAR au classpath de compilation.",
   "h3_boundaries": "Limites",
   "p_boundaries_intro": "Pour garantir un comportement sûr et prévisible, la version actuelle maintient délibérément les limites suivantes",
   "boundaries": [

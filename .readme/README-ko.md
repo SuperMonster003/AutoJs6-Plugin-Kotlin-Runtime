@@ -99,6 +99,8 @@ class Main : AutoJsJvmEntry {
 
 `console().log/error`는 스크립트 실행 중 한 줄씩 실시간으로 전달됩니다. `sleep`은 중지 조작으로 즉시 중단할 수 있습니다. 더 많은 예제는 [samples](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime/tree/main/samples) 디렉터리를 참조: 기능 스모크 `m5-capabilities.kt`, 취소 데모 `m6-cancellation.kt`, 코루틴 예제 `coroutines.kt`.
 
+편집기 자동 완성: Ace Editor 플러그인은 이 플러그인이 고정한 `protocol/jvm-source-api.aar`(JVM Entry API 2)를 기준으로 `AutoJsJvmEntry`, `JvmScriptContext` 등 6개 타입, 메서드 13개의 자동 완성을 내장합니다(Entry API 2에는 `args()`와 `clipboard()`가 없습니다). 다른 IDE에서는 해당 AAR의 `classes.jar`를 컴파일 클래스패스에 추가하세요.
+
 ******
 
 ### 기능 경계

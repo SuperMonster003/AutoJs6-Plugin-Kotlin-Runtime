@@ -30,6 +30,7 @@
   "h3_usage": "使用例",
   "p_usage_intro": "現在の 4 つのホスト能力すべてを実演する, すぐ実行できる最小例です",
   "p_usage_note": "`console().log/error` はスクリプト実行中に一行ずつリアルタイムで転送されます. `sleep` は停止操作で即座に中断できます. その他の例は [samples]({{ samples_url }}) ディレクトリを参照: 能力スモーク `m5-capabilities.kt`, キャンセルデモ `m6-cancellation.kt`, コルーチン例 `coroutines.kt`.",
+  "p_editor_completion": "エディター補完: Ace Editor プラグインは, 本プラグインが固定した `protocol/jvm-source-api.aar` (JVM Entry API 2) に基づき `AutoJsJvmEntry`, `JvmScriptContext` など 6 個の型, 合計 13 個のメソッドの補完を内蔵します (Entry API 2 には `args()` と `clipboard()` がありません). 他の IDE では, その AAR 内の `classes.jar` をコンパイルクラスパスに追加してください.",
   "h3_boundaries": "機能境界",
   "p_boundaries_intro": "安全で予測可能な動作を保つため, 現行バージョンは意図的に以下の境界を維持しています",
   "boundaries": [

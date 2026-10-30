@@ -30,6 +30,7 @@
   "h3_usage": "Usage Example",
   "p_usage_intro": "A minimal ready-to-run example demonstrating all four current host capabilities",
   "p_usage_note": "`console().log/error` streams line by line while the script is running; `sleep` is promptly interrupted by a stop action. More examples live in the [samples]({{ samples_url }}) directory: capability smoke test `m5-capabilities.kt`, cancellation demo `m6-cancellation.kt`, and coroutine example `coroutines.kt`.",
+  "p_editor_completion": "Editor completion: from the frozen `protocol/jvm-source-api.aar` of this plugin (JVM Entry API 2), the Ace Editor plugin bundles completion for `AutoJsJvmEntry`, `JvmScriptContext` and the other types, 6 types with 13 methods (Entry API 2 has no `args()` or `clipboard()`). With other IDEs, add `classes.jar` from that AAR to the compile classpath.",
   "h3_boundaries": "Boundaries",
   "p_boundaries_intro": "To keep behavior safe and predictable, the current version deliberately maintains the following boundaries",
   "boundaries": [

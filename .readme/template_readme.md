@@ -83,6 +83,8 @@ class Main : AutoJsJvmEntry {
 
 {{ p_usage_note }}
 
+{{ p_editor_completion }}
+
 ******
 
 ### {{ h3_boundaries }}

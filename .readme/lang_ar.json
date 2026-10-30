@@ -30,6 +30,7 @@
   "h3_usage": "مثال الاستخدام",
   "p_usage_intro": "مثال أدنى جاهز للتشغيل يوضح قدرات المضيف الأربع الحالية جميعها",
   "p_usage_note": "يُبثّ `console().log/error` سطرًا بسطر أثناء تشغيل السكربت؛ ويُقاطَع `sleep` فورًا بإجراء الإيقاف. مزيد من الأمثلة في مجلد [samples]({{ samples_url }}): اختبار القدرات `m5-capabilities.kt`، وعرض الإلغاء `m6-cancellation.kt`، ومثال الكوروتينات `coroutines.kt`.",
+  "p_editor_completion": "الإكمال في المحرر: استنادا إلى الملف `protocol/jvm-source-api.aar` المثبت في هذه الإضافة (JVM Entry API 2), تتضمن إضافة Ace Editor إكمال الأنواع `AutoJsJvmEntry` و`JvmScriptContext` وغيرها, 6 أنواع و13 طريقة (لا يحتوي Entry API 2 على `args()` و`clipboard()`). في بيئات التطوير الأخرى أضف `classes.jar` من ذلك الملف إلى classpath الترجمة.",
   "h3_boundaries": "الحدود",
   "p_boundaries_intro": "حفاظًا على سلوك آمن وقابل للتنبؤ، يحافظ الإصدار الحالي عمدًا على الحدود التالية",
   "boundaries": [

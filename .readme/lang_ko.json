@@ -30,6 +30,7 @@
   "h3_usage": "사용 예시",
   "p_usage_intro": "현재 4가지 호스트 기능을 모두 시연하는, 바로 실행 가능한 최소 예제입니다",
   "p_usage_note": "`console().log/error`는 스크립트 실행 중 한 줄씩 실시간으로 전달됩니다. `sleep`은 중지 조작으로 즉시 중단할 수 있습니다. 더 많은 예제는 [samples]({{ samples_url }}) 디렉터리를 참조: 기능 스모크 `m5-capabilities.kt`, 취소 데모 `m6-cancellation.kt`, 코루틴 예제 `coroutines.kt`.",
+  "p_editor_completion": "편집기 자동 완성: Ace Editor 플러그인은 이 플러그인이 고정한 `protocol/jvm-source-api.aar`(JVM Entry API 2)를 기준으로 `AutoJsJvmEntry`, `JvmScriptContext` 등 6개 타입, 메서드 13개의 자동 완성을 내장합니다(Entry API 2에는 `args()`와 `clipboard()`가 없습니다). 다른 IDE에서는 해당 AAR의 `classes.jar`를 컴파일 클래스패스에 추가하세요.",
   "h3_boundaries": "기능 경계",
   "p_boundaries_intro": "안전하고 예측 가능한 동작을 위해 현재 버전은 의도적으로 다음 경계를 유지합니다",
   "boundaries": [

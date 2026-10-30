@@ -99,6 +99,8 @@ class Main : AutoJsJvmEntry {
 
 `console().log/error` 在脚本运行期间逐行实时回传; `sleep` 可被停止操作即时中断. 更多示例见 [samples](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime/tree/main/samples) 目录: 能力冒烟 `m5-capabilities.kt`, 取消演示 `m6-cancellation.kt`, 协程示例 `coroutines.kt`.
 
+编辑器补全: Ace Editor 插件按本插件冻结的 `protocol/jvm-source-api.aar` (JVM Entry API 2) 内置 `AutoJsJvmEntry`, `JvmScriptContext` 等 6 个类型的补全, 共 13 个方法 (Entry API 2 没有 `args()` 与 `clipboard()`). 使用其他 IDE 时, 可把该 AAR 中的 `classes.jar` 加入编译类路径.
+
 ******
 
 ### 能力边界

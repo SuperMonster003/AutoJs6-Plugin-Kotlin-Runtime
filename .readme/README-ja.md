@@ -99,6 +99,8 @@ class Main : AutoJsJvmEntry {
 
 `console().log/error` はスクリプト実行中に一行ずつリアルタイムで転送されます. `sleep` は停止操作で即座に中断できます. その他の例は [samples](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime/tree/main/samples) ディレクトリを参照: 能力スモーク `m5-capabilities.kt`, キャンセルデモ `m6-cancellation.kt`, コルーチン例 `coroutines.kt`.
 
+エディター補完: Ace Editor プラグインは, 本プラグインが固定した `protocol/jvm-source-api.aar` (JVM Entry API 2) に基づき `AutoJsJvmEntry`, `JvmScriptContext` など 6 個の型, 合計 13 個のメソッドの補完を内蔵します (Entry API 2 には `args()` と `clipboard()` がありません). 他の IDE では, その AAR 内の `classes.jar` をコンパイルクラスパスに追加してください.
+
 ******
 
 ### 機能境界

@@ -99,6 +99,8 @@ class Main : AutoJsJvmEntry {
 
 يُبثّ `console().log/error` سطرًا بسطر أثناء تشغيل السكربت؛ ويُقاطَع `sleep` فورًا بإجراء الإيقاف. مزيد من الأمثلة في مجلد [samples](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime/tree/main/samples): اختبار القدرات `m5-capabilities.kt`، وعرض الإلغاء `m6-cancellation.kt`، ومثال الكوروتينات `coroutines.kt`.
 
+الإكمال في المحرر: استنادا إلى الملف `protocol/jvm-source-api.aar` المثبت في هذه الإضافة (JVM Entry API 2), تتضمن إضافة Ace Editor إكمال الأنواع `AutoJsJvmEntry` و`JvmScriptContext` وغيرها, 6 أنواع و13 طريقة (لا يحتوي Entry API 2 على `args()` و`clipboard()`). في بيئات التطوير الأخرى أضف `classes.jar` من ذلك الملف إلى classpath الترجمة.
+
 ******
 
 ### الحدود

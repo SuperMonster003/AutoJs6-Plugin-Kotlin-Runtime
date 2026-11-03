@@ -166,7 +166,7 @@
 
 > 本仓库消费 `protocol/` 冻结 AAR，新能力必须先在宿主侧落地协议，再刷新快照。
 
-- [x] 整理并向宿主提交「能力扩展提案」: 候选按优先级——`clipboard.read/write`、`storage`（宿主授权的局部文件读写）、`http.request`（宿主代理出网）、`notification.post`、`engines.exec`（脚本互调）; 每项含权限模型与 payload 上限建议；完整提案已通过 Private AutoJs6 [`issue #3`](https://github.com/SuperMonster003/AutoJs6-Private/issues/3) 正式提交
+- [x] 整理并向宿主提交「能力扩展提案」: 候选按优先级——`clipboard.read/write`、`storage`（宿主授权的局部文件读写）、`http.request`（宿主代理出网）、`notification.post`、`engines.exec`（脚本互调）; 每项含权限模型与 payload 上限建议；完整提案已通过 Private AutoJs6 issue #3 正式提交 (该仓库已于 2026-11-03 删除, 提案原文见 [docs/proposals/jvm-source-protocol-1.2-capabilities.md](docs/proposals/jvm-source-protocol-1.2-capabilities.md))
 - [x] 演练协议刷新 SOP: 干净 detached 宿主提交离线生成三组 debug AAR，识别并拒绝 release 变体；三份 `classes.jar` 逐字节一致、AIDL/consumer rules 仅 CRLF/LF 差异且归一化后一致；schema-2 lock 固化 `sourceDirty=false`、变体及确切 task/output，`docs/PROTOCOL_REFRESH.md` 与 staging-only 脚本就位，三项 pinned-input 门禁全绿
 - [x] 双版本协商测试: `JvmProviderInfo.protocolMin/Max` 覆盖 7 组 1.1↔1.2 组合，包括老宿主+兼容新插件降级 1.1、新宿主+老插件降级 1.1、双方兼容时选择 1.2，以及 1.2-only 与 1.1-only 无交集时稳定拒绝
 - [x] `RemoteJvmScriptContext` 的现有 `app.launch` / `toast.show` 已经由可执行的「授权校验 → payload 校验 → dispatch → 响应校验」四段式模板承载；每个阶段的短路顺序均有独立单测，未来每项新能力仍须添加方法级正反用例

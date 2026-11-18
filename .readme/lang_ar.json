@@ -82,5 +82,55 @@
   "text_link_samples": "مجلد الأمثلة",
   "text_link_roadmap": "خارطة طريق المشروع (مع سجلات التحقق لكل مرحلة)",
   "text_link_third_party": "إشعارات الأطراف الثالثة",
-  "p_icon_artwork": "قدم مسؤول المشروع [الصورة الأصلية]({{ icon_source_url }}). يحفظ `.icons/recipe.json` التعديلات ويمكن استخدام `python .python/generate_icon_studio.py --check` للتحقق من تطابق الوصفة والموارد."
+  "p_icon_artwork": "قدم مسؤول المشروع [الصورة الأصلية]({{ icon_source_url }}). يحفظ `.icons/recipe.json` التعديلات ويمكن استخدام `python .python/generate_icon_studio.py --check` للتحقق من تطابق الوصفة والموارد.",
+  "instruction_p_what": "تتيح Kotlin Runtime لـ AutoJs6 تشغيل الشيفرة المصدرية بلغة Kotlin مباشرة: عند تشغيل ملف `.kt` في AutoJs6 تترجم هذه الإضافة الشيفرة بمترجم Kotlin {{ kotlin_version }} المدمج و D8 {{ d8_version }}, ثم تنفذها في عملية مستقلة لهذه الإضافة. ومن خلال `context` الذي تتلقاه دالة الدخول يستخدم السكربت ميزات AutoJs6 مثل وحدة التحكم و toast وتشغيل التطبيقات, ويمكنه أيضا استخدام coroutines في Kotlin.",
+  "instruction_h3_start": "البدء",
+  "instruction_start_steps": [
+    "تأكد من أن هذه الإضافة مفعّلة في مركز الإضافات في AutoJs6.",
+    "أنشئ ملف `.kt` في AutoJs6 (يمكن اختيار أي اسم للملف), واكتب صنف الدخول `Main` الذي ينفذ `AutoJsJvmEntry`; انظر المثال أدناه.",
+    "شغّل الملف كالمعتاد: تختار AutoJs6 هذه الإضافة تلقائيا لترجمته وتشغيله, ويظهر الإخراج في وحدة تحكم AutoJs6."
+  ],
+  "instruction_h3_features": "الميزات الرئيسية",
+  "instruction_features": [
+    "**دون حاسوب**: يعمل المترجم على الهاتف, فلا حاجة إلى Android Studio أو أدوات أخرى.",
+    "**عملية مستقلة**: تجري الترجمة والتنفيذ في عملية هذه الإضافة, وتنتهي العملية بعد كل تشغيل; ولا تؤثر الأخطاء في AutoJs6 أو السكربتات الأخرى.",
+    "**ميزات AutoJs6**: يوفر `context` الإخراج إلى وحدة التحكم و toast والانتظار الذي يقطعه إيقاف السكربت وتشغيل التطبيقات.",
+    "**coroutines**: تتوفر `runBlocking` و `async` و `delay` وغيرها من kotlinx.coroutines {{ coroutines_version }}; وتنقطع coroutines عند إيقاف السكربت.",
+    "**ذاكرة مؤقتة للترجمة**: إذا لم تتغير الشيفرة المصدرية, يعيد التشغيل التالي استخدام نتيجة الترجمة السابقة.",
+    "**تحديد موضع الخطأ**: تظهر أخطاء الترجمة في وحدة التحكم مع السطر والعمود."
+  ],
+  "instruction_h3_script": "الاستخدام في السكربتات",
+  "instruction_p_script": "يجب أن يكون اسم صنف الدخول `Main` وأن ينفذ `AutoJsJvmEntry`:",
+  "instruction_p_script_coroutines": "عند استخدام coroutines انتظر انتهاء جميع المهام داخل `run` باستخدام `runBlocking`. يُكتب المقطع التالي داخل الدالة `run`, ويحتاج الملف إلى `import kotlinx.coroutines.*` في بدايته:",
+  "instruction_script_notes": [
+    "لا يُدعم سوى ملف `.kt` واحد. والمكتبات المتاحة هي مكتبة Kotlin القياسية و kotlinx.coroutines وواجهات نظام Android; ولا يمكن استخدام ملفات مصدرية أخرى أو تبعيات Maven أو ملفات JAR أخرى.",
+    "تنتهي عملية هذه الإضافة بمجرد عودة `run` ولا تستمر المهام في الخلفية, لذا انتظر coroutines داخل `run` ولا تستخدم `GlobalScope`. ولا يوجد في العملية خيط واجهة, لذا لا تتوفر `Dispatchers.Main`.",
+    "يستمر كل تشغيل (بما في ذلك الترجمة) 30 ثانية كحد أقصى افتراضيا; وعند إيقاف السكربت تنقطع `sleep` و coroutines فورا."
+  ],
+  "instruction_h3_requirements": "المتطلبات",
+  "instruction_requirements": [
+    "Android 8.0 أو أحدث و AutoJs6 6.8.0 أو أحدث.",
+    "يجب أن تكون AutoJs6 وهذه الإضافة موقعتين بالتوقيع نفسه.",
+    "لا تحتاج هذه الإضافة إلى أذونات إضافية."
+  ],
+  "instruction_h3_faq": "الأسئلة الشائعة",
+  "instruction_faq": [
+    {
+      "q": "يظهر `Unresolved reference` عند الترجمة",
+      "a": "السبب الأكثر شيوعا هو نقص import; فمثلا تحتاج coroutines إلى `import kotlinx.coroutines.*`. ولا توفر هذه الإضافة سوى مكتبة Kotlin القياسية و kotlinx.coroutines, لذا لا يمكن استخدام أصناف من مكتبات أخرى."
+    },
+    {
+      "q": "يظهر `JVM_SOURCE_PROVIDER_BUSY` عند التشغيل",
+      "a": "لا تشغّل هذه الإضافة سوى سكربت Kotlin واحد في كل مرة. انتظر انتهاء السكربت السابق أو أوقفه أولا في AutoJs6, ثم شغّل مجددا."
+    },
+    {
+      "q": "يظهر `JVM_SOURCE_TIMEOUT` عند التشغيل",
+      "a": "تجاوز التشغيل حده الزمني (30 ثانية افتراضيا, بما في ذلك الترجمة). قصّر مدة كل تشغيل, مثلا بتقسيم المهمة الكبيرة على عدة مرات تشغيل."
+    },
+    {
+      "q": "يظهر `JVM_SOURCE_PROVIDER_DISABLED` أو `JVM_SOURCE_PROVIDER_UNTRUSTED` عند التشغيل",
+      "a": "الأول يعني أن هذه الإضافة متوقفة في مركز الإضافات, فأعد تفعيلها. والثاني يعني أن توقيعي هذه الإضافة و AutoJs6 مختلفان, فتأكد من أنهما من مصدر الإصدار نفسه."
+    }
+  ],
+  "instruction_p_more": "جميع دوال `context` في [وثائق AutoJs6 > Kotlin Runtime]({{ docs_autojs6_url }}/#/kotlinRuntime), ومعلومات أخرى في [صفحة المشروع]({{ repo_url }})."
 }

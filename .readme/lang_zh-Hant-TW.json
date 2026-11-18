@@ -82,5 +82,55 @@
   "text_link_samples": "範例目錄",
   "text_link_roadmap": "專案路線圖 (含各里程碑驗證記錄)",
   "text_link_third_party": "第三方元件聲明",
-  "p_icon_artwork": "圖示[原稿]({{ icon_source_url }})由維護者提供. `.icons/recipe.json` 儲存後續調整參數, 使用 `python .python/generate_icon_studio.py --check` 檢查配方與資源的一致性."
+  "p_icon_artwork": "圖示[原稿]({{ icon_source_url }})由維護者提供. `.icons/recipe.json` 儲存後續調整參數, 使用 `python .python/generate_icon_studio.py --check` 檢查配方與資源的一致性.",
+  "instruction_p_what": "Kotlin Runtime 讓 AutoJs6 直接執行 Kotlin 原始碼: 在 AutoJs6 中執行 `.kt` 檔案時, 本外掛用內建的 Kotlin {{ kotlin_version }} 編譯器與 D8 {{ d8_version }} 編譯原始碼, 然後在本外掛的獨立行程中執行. 指令碼透過進入點方法收到的 `context` 使用主控台, toast 與啟動應用程式等 AutoJs6 功能, 也可以使用 Kotlin 協程.",
+  "instruction_h3_start": "開始使用",
+  "instruction_start_steps": [
+    "確認 AutoJs6 外掛中心裡本外掛已啟用.",
+    "在 AutoJs6 中新增 `.kt` 檔案 (檔名可以任意), 寫一個實作 `AutoJsJvmEntry` 的進入點類別 `Main`, 範例見下文.",
+    "照常執行該檔案: AutoJs6 自動選用本外掛編譯並執行, 輸出顯示在 AutoJs6 的主控台中."
+  ],
+  "instruction_h3_features": "主要功能",
+  "instruction_features": [
+    "**不需電腦**: 編譯器在手機上執行, 不需要 Android Studio 等工具.",
+    "**獨立行程**: 編譯與執行都在本外掛的行程中進行, 每次執行結束後行程即結束; 出錯不影響 AutoJs6 與其他指令碼.",
+    "**AutoJs6 功能**: `context` 提供主控台輸出, toast, 可被停止操作中斷的休眠與啟動應用程式.",
+    "**協程**: 可以使用 kotlinx.coroutines {{ coroutines_version }} 的 `runBlocking`, `async`, `delay` 等; 停止指令碼時協程隨之中斷.",
+    "**編譯快取**: 原始碼沒有變化時, 再次執行直接使用上次的編譯結果.",
+    "**錯誤定位**: 編譯錯誤顯示在主控台中, 附有行列位置."
+  ],
+  "instruction_h3_script": "在指令碼中使用",
+  "instruction_p_script": "進入點類別的名稱固定為 `Main`, 須實作 `AutoJsJvmEntry`:",
+  "instruction_p_script_coroutines": "使用協程時, 在 `run` 中用 `runBlocking` 等待全部工作完成. 下面的片段寫在 `run` 函式中, 檔案開頭需要 `import kotlinx.coroutines.*`:",
+  "instruction_script_notes": [
+    "只支援單一 `.kt` 檔案. 可用的程式庫為 Kotlin 標準程式庫, kotlinx.coroutines 與 Android 系統介面; 不能引用其他原始檔, Maven 相依項目或其他 JAR.",
+    "本外掛的行程在 `run` 傳回後即結束, 背景工作不會繼續執行, 所以請在 `run` 中等待協程完成, 不要使用 `GlobalScope`. 行程中沒有介面執行緒, `Dispatchers.Main` 無法使用.",
+    "每次執行 (包括編譯) 預設最長 30 秒; 停止指令碼時 `sleep` 與協程會立即中斷."
+  ],
+  "instruction_h3_requirements": "執行需求",
+  "instruction_requirements": [
+    "Android 8.0 或更高版本, AutoJs6 6.8.0 或更高版本.",
+    "AutoJs6 與本外掛須使用相同的簽章.",
+    "本外掛不需要額外的權限."
+  ],
+  "instruction_h3_faq": "常見問題",
+  "instruction_faq": [
+    {
+      "q": "編譯時提示 `Unresolved reference`",
+      "a": "最常見的原因是缺少 import, 例如使用協程時需要 `import kotlinx.coroutines.*`. 本外掛只提供 Kotlin 標準程式庫與 kotlinx.coroutines, 其他程式庫中的類別無法使用."
+    },
+    {
+      "q": "執行時提示 `JVM_SOURCE_PROVIDER_BUSY`",
+      "a": "本外掛同一時間只執行一個 Kotlin 指令碼. 請等前一個指令碼結束, 或先在 AutoJs6 中停止它, 然後再次執行."
+    },
+    {
+      "q": "執行時提示 `JVM_SOURCE_TIMEOUT`",
+      "a": "本次執行超過了時限 (預設 30 秒, 包括編譯). 請縮短單次執行的耗時, 例如把大任務分成多次執行."
+    },
+    {
+      "q": "執行時提示 `JVM_SOURCE_PROVIDER_DISABLED` 或 `JVM_SOURCE_PROVIDER_UNTRUSTED`",
+      "a": "前者表示本外掛在外掛中心被關閉, 請重新啟用; 後者表示本外掛與 AutoJs6 的簽章不同, 請確認兩者來自同一發布來源."
+    }
+  ],
+  "instruction_p_more": "`context` 的全部方法見 [AutoJs6 文件 > Kotlin 執行階段 (Kotlin Runtime)]({{ docs_autojs6_url }}/#/kotlinRuntime), 其他資訊見 [專案首頁]({{ repo_url }})."
 }

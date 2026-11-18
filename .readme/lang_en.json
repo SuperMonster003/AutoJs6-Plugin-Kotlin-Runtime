@@ -82,5 +82,55 @@
   "text_link_samples": "Samples directory",
   "text_link_roadmap": "Project roadmap (with per-milestone verification records)",
   "text_link_third_party": "Third-party notices",
-  "p_icon_artwork": "The [original artwork]({{ icon_source_url }}) was supplied by the maintainer. `.icons/recipe.json` records later adjustments; use `python .python/generate_icon_studio.py --check` to verify the recipe and resources."
+  "p_icon_artwork": "The [original artwork]({{ icon_source_url }}) was supplied by the maintainer. `.icons/recipe.json` records later adjustments; use `python .python/generate_icon_studio.py --check` to verify the recipe and resources.",
+  "instruction_p_what": "Kotlin Runtime lets AutoJs6 run Kotlin source code directly: when you run a `.kt` file in AutoJs6, this plugin compiles it with the built-in Kotlin {{ kotlin_version }} compiler and D8 {{ d8_version }}, then runs it in this plugin's separate process. Through the `context` that the entry method receives, the script uses AutoJs6 features such as the console, toasts and app launching, and it can also use Kotlin coroutines.",
+  "instruction_h3_start": "Getting started",
+  "instruction_start_steps": [
+    "Make sure this plugin is enabled in the AutoJs6 Plugin Center.",
+    "Create a `.kt` file in AutoJs6 (any file name works) and write an entry class `Main` that implements `AutoJsJvmEntry`; see the example below.",
+    "Run the file as usual: AutoJs6 picks this plugin automatically to compile and run it, and the output appears in the AutoJs6 console."
+  ],
+  "instruction_h3_features": "Main features",
+  "instruction_features": [
+    "**No computer needed**: the compiler runs on the phone, so Android Studio and other tools are not required.",
+    "**Separate process**: compilation and execution happen in this plugin's process, which exits after each run; errors do not affect AutoJs6 or other scripts.",
+    "**AutoJs6 features**: `context` provides console output, toasts, sleeping that the stop action can interrupt, and app launching.",
+    "**Coroutines**: `runBlocking`, `async`, `delay` and more from kotlinx.coroutines {{ coroutines_version }} are available; coroutines are interrupted when the script is stopped.",
+    "**Compile cache**: when the source has not changed, running it again reuses the previous compile result.",
+    "**Error locations**: compile errors appear in the console with their line and column."
+  ],
+  "instruction_h3_script": "Using it in scripts",
+  "instruction_p_script": "The entry class must be named `Main` and implement `AutoJsJvmEntry`:",
+  "instruction_p_script_coroutines": "When you use coroutines, wait for all tasks inside `run` with `runBlocking`. The snippet below goes inside the `run` function, and the file needs `import kotlinx.coroutines.*` at the top:",
+  "instruction_script_notes": [
+    "Only a single `.kt` file is supported. The available libraries are the Kotlin standard library, kotlinx.coroutines and the Android system APIs; other source files, Maven dependencies and other JARs cannot be used.",
+    "This plugin's process exits once `run` returns, and background tasks do not keep running, so wait for coroutines inside `run` and do not use `GlobalScope`. The process has no UI thread, so `Dispatchers.Main` is not available.",
+    "Each run (compilation included) lasts at most 30 seconds by default; when the script is stopped, `sleep` and coroutines are interrupted at once."
+  ],
+  "instruction_h3_requirements": "Requirements",
+  "instruction_requirements": [
+    "Android 8.0 or later and AutoJs6 6.8.0 or later.",
+    "AutoJs6 and this plugin must be signed with the same signature.",
+    "This plugin needs no extra permission."
+  ],
+  "instruction_h3_faq": "FAQ",
+  "instruction_faq": [
+    {
+      "q": "Compiling reports `Unresolved reference`",
+      "a": "The most common cause is a missing import; coroutines, for example, need `import kotlinx.coroutines.*`. This plugin only provides the Kotlin standard library and kotlinx.coroutines, so classes from other libraries cannot be used."
+    },
+    {
+      "q": "The run reports `JVM_SOURCE_PROVIDER_BUSY`",
+      "a": "This plugin runs only one Kotlin script at a time. Wait for the previous script to finish, or stop it in AutoJs6 first, then run again."
+    },
+    {
+      "q": "The run reports `JVM_SOURCE_TIMEOUT`",
+      "a": "The run went over its time limit (30 seconds by default, compilation included). Shorten each run, for example by splitting a large task into several runs."
+    },
+    {
+      "q": "The run reports `JVM_SOURCE_PROVIDER_DISABLED` or `JVM_SOURCE_PROVIDER_UNTRUSTED`",
+      "a": "The first means this plugin is turned off in the Plugin Center; enable it again. The second means this plugin and AutoJs6 have different signatures; make sure both come from the same release source."
+    }
+  ],
+  "instruction_p_more": "See [AutoJs6 documentation > Kotlin Runtime]({{ docs_autojs6_url }}/#/kotlinRuntime) for every method of `context`, and the [project homepage]({{ repo_url }}) for more information."
 }

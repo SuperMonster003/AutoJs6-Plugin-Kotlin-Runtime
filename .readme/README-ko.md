@@ -70,7 +70,7 @@ AutoJs6 Kotlin Runtime 플러그인을 사용하면 AutoJs6에서 단일 파일 
 ******
 
 - **설치** — [Releases](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime/releases)에서 APK를 내려받아 설치하거나, 아래 「빌드」 절에 따라 로컬 빌드합니다. 주의: 플러그인은 AutoJs6와 동일한 인증서로 서명되어야 합니다. GitHub Actions가 생성하는 임시 인증서 debug APK는 빌드 검사용일 뿐 실기기 통합에는 사용할 수 없습니다. 호스트 AutoJs6 버전 코드는 5276 이상이어야 합니다.
-- **활성화** — JVM 소스 실행은 현재 AutoJs6의 실험적 기능입니다: 호스트에서 실험 스위치를 켜고, Kotlin 언어의 컴파일러 구성 요소로 이 플러그인을 명시적으로 선택하세요. 설정이 없으면 실행 시 각각 안정 오류 코드 `JVM_SOURCE_EXPERIMENT_DISABLED` / `JVM_SOURCE_PROVIDER_NOT_SELECTED`가 표시됩니다.
+- **활성화** — 스위치를 켜거나 직접 선택할 필요가 없습니다: AutoJs6가 `.kt` 파일을 실행할 때 사용 가능한 Kotlin 컴파일러 구성 요소가 하나 (이 플러그인)만 설치되어 있으면 자동으로 선택됩니다. 사용 가능한 Kotlin 컴파일러 구성 요소가 여러 개 설치되어 있으면 자동으로 선택되지 않으며 실행 시 오류 코드 `JVM_SOURCE_PROVIDER_NOT_SELECTED`가 표시됩니다. 이 플러그인만 남겨 두면 해결됩니다.
 - **실행** — AutoJs6 에디터에서 `.kt` 파일을 새로 만들고, `AutoJsJvmEntry` 인터페이스를 구현한 진입 클래스를 작성한 뒤 실행을 누릅니다 (아래 사용 예시 참조). 현재 호스트는 소스 이름을 `Main.kt`로 정규화하며 진입 단순명은 `Main`으로 고정됩니다. 일반 ASCII 패키지와 import 문은 선택 사항입니다.
 - **문제 해결** — 컴파일 실패 시 콘솔에 K2 진단과 행/열 위치가 표시됩니다. 흔한 4가지 오류 (import 누락, 타입 불일치, 진입 인터페이스 미구현, 패키지 불일치)의 이중 언어 해설은 [samples/errors](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime/tree/main/samples/errors)에 있습니다. 실행 실패는 안정 오류 코드 (`JVM_SOURCE_COMPILE_FAILED`, `JVM_SOURCE_TIMEOUT` 등)만 표시하며 내부 경로를 노출하지 않습니다.
 

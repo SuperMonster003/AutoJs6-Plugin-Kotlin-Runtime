@@ -22,7 +22,7 @@
   "quick_start_install_title": "التثبيت",
   "quick_start_install": "نزّل ملف APK من [Releases]({{ repo_url }}/releases) وثبّته، أو ابنِ محليًا كما في قسم البناء أدناه. تنبيه: يجب توقيع الإضافة بنفس شهادة AutoJs6؛ وملف debug APK ذو الشهادة المؤقتة الصادر عن GitHub Actions مخصص لفحص البناء فقط ولا يمكنه التكامل مع مضيف حقيقي. يجب ألا يقل رمز إصدار مضيف AutoJs6 عن {{ host_min_version_code }}.",
   "quick_start_enable_title": "التفعيل",
-  "quick_start_enable": "تشغيل شيفرة JVM حاليًا ميزة تجريبية في AutoJs6: فعّل مفتاح التجربة في المضيف، ثم اختر هذه الإضافة صراحةً كمكوّن المترجم للغة Kotlin. إن لم تفعل، يعرض التشغيل رمزي الخطأ الثابتين `JVM_SOURCE_EXPERIMENT_DISABLED` أو `JVM_SOURCE_PROVIDER_NOT_SELECTED` على التوالي.",
+  "quick_start_enable": "لا حاجة إلى تفعيل مفتاح أو اختيار يدوي: عندما يشغّل AutoJs6 ملف `.kt` ولا يوجد مثبتًا إلا مكوّن مترجم Kotlin واحد صالح للاستخدام (هذه الإضافة), يُختار تلقائيًا. إذا ثُبّتت عدة مكوّنات مترجم Kotlin صالحة للاستخدام, فلا يُختار أي منها تلقائيًا ويعرض التشغيل رمز الخطأ `JVM_SOURCE_PROVIDER_NOT_SELECTED`; يكفي الإبقاء على هذه الإضافة وحدها.",
   "quick_start_run_title": "التشغيل",
   "quick_start_run": "أنشئ ملف `.kt` في محرر AutoJs6، واكتب صنف دخول ينفّذ الواجهة `AutoJsJvmEntry` ثم اضغط تشغيل (انظر مثال الاستخدام أدناه). يوحّد المضيف الحالي اسم المصدر إلى `Main.kt` مع تثبيت الاسم البسيط للدخول على `Main`؛ وحزمة ASCII عادية وعبارات import اختيارية.",
   "quick_start_debug_title": "استكشاف الأخطاء",

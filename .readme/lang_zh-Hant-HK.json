@@ -22,7 +22,7 @@
   "quick_start_install_title": "怎麼裝",
   "quick_start_install": "從 [Releases]({{ repo_url }}/releases) 下載 APK 並安裝, 或按下方「構建」小節本地構建. 注意: 插件必須與 AutoJs6 使用相同證書簽名, GitHub Actions 產出的臨時證書 debug APK 只供構建檢查, 無法用於真機整合; 宿主 AutoJs6 版本號需不低於 {{ host_min_version_code }}.",
   "quick_start_enable_title": "怎麼啟用",
-  "quick_start_enable": "JVM 源碼運行目前是 AutoJs6 的實驗性功能: 需在宿主中開啟該實驗開關, 並為 Kotlin 語言明確選擇本插件作為編譯組件. 未開啟或未選擇時, 運行會分別提示穩定錯誤碼 `JVM_SOURCE_EXPERIMENT_DISABLED` 與 `JVM_SOURCE_PROVIDER_NOT_SELECTED`.",
+  "quick_start_enable": "無需開啟開關或手動選擇: AutoJs6 運行 `.kt` 文件時, 若只裝有一個可用的 Kotlin 編譯組件 (即本插件), 會自動選用它. 同時裝有多個可用的 Kotlin 編譯組件時不會自動選擇, 運行會提示錯誤碼 `JVM_SOURCE_PROVIDER_NOT_SELECTED`, 只保留本插件即可.",
   "quick_start_run_title": "怎麼跑",
   "quick_start_run": "在 AutoJs6 編輯器中新建 `.kt` 檔案, 編寫一個實現 `AutoJsJvmEntry` 介面的入口類後點擊運行 (見下方「使用示例」). 目前宿主會把源碼統一命名為 `Main.kt`, 入口類簡單名固定為 `Main`; 可選攜帶普通 ASCII 包名與 import 語句.",
   "quick_start_debug_title": "出錯了看哪裏",

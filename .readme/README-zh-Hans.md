@@ -70,7 +70,7 @@ AutoJs6 Kotlin Runtime 插件让 AutoJs6 可以直接编译并运行单文件 Ko
 ******
 
 - **怎么装** — 从 [Releases](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime/releases) 下载 APK 并安装, 或按下方「构建」小节本地构建. 注意: 插件必须与 AutoJs6 使用相同证书签名, GitHub Actions 产出的临时证书 debug APK 仅供构建检查, 无法用于真机集成; 宿主 AutoJs6 版本号需不低于 5276.
-- **怎么启用** — JVM 源码运行目前是 AutoJs6 的实验性功能: 需在宿主中开启该实验开关, 并为 Kotlin 语言显式选择本插件作为编译组件. 未开启或未选择时, 运行会分别提示稳定错误码 `JVM_SOURCE_EXPERIMENT_DISABLED` 与 `JVM_SOURCE_PROVIDER_NOT_SELECTED`.
+- **怎么启用** — 无需开启开关或手动选择: AutoJs6 运行 `.kt` 文件时, 若只装有一个可用的 Kotlin 编译组件 (即本插件), 会自动选用它. 同时装有多个可用的 Kotlin 编译组件时不会自动选择, 运行会提示错误码 `JVM_SOURCE_PROVIDER_NOT_SELECTED`, 只保留本插件即可.
 - **怎么跑** — 在 AutoJs6 编辑器中新建 `.kt` 文件, 编写一个实现 `AutoJsJvmEntry` 接口的入口类后点击运行 (见下方「使用示例」). 当前宿主会把源码统一命名为 `Main.kt`, 入口类简单名固定为 `Main`; 可选携带普通 ASCII 包名与 import 语句.
 - **出错了看哪里** — 编译失败时控制台会显示 K2 诊断与行列位置; 缺 import、类型不匹配、未实现入口接口、包名与请求不符四类常见错误的双语讲解见 [samples/errors](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime/tree/main/samples/errors). 运行期失败只给出稳定错误码 (如 `JVM_SOURCE_COMPILE_FAILED`、`JVM_SOURCE_TIMEOUT`), 不泄露内部路径.
 

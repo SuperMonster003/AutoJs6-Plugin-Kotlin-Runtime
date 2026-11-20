@@ -70,7 +70,7 @@ AutoJs6 Kotlin Runtime 插件讓 AutoJs6 可以直接編譯並執行單檔案 Ko
 ******
 
 - **怎麼裝** — 從 [Releases](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime/releases) 下載 APK 並安裝, 或按下方「建置」小節本地建置. 注意: 插件必須與 AutoJs6 使用相同憑證簽章, GitHub Actions 產出的臨時憑證 debug APK 只供建置檢查, 無法用於真機整合; 宿主 AutoJs6 版本號需不低於 5276.
-- **怎麼啟用** — JVM 原始碼執行目前是 AutoJs6 的實驗性功能: 需在宿主中開啟該實驗開關, 並為 Kotlin 語言明確選擇本插件作為編譯元件. 未開啟或未選擇時, 執行會分別提示穩定錯誤碼 `JVM_SOURCE_EXPERIMENT_DISABLED` 與 `JVM_SOURCE_PROVIDER_NOT_SELECTED`.
+- **怎麼啟用** — 無需開啟開關或手動選擇: AutoJs6 執行 `.kt` 檔案時, 若只安裝了一個可用的 Kotlin 編譯元件 (即本插件), 會自動選用它. 同時安裝了多個可用的 Kotlin 編譯元件時不會自動選擇, 執行會提示錯誤碼 `JVM_SOURCE_PROVIDER_NOT_SELECTED`, 只保留本插件即可.
 - **怎麼跑** — 在 AutoJs6 編輯器中新建 `.kt` 檔案, 編寫一個實作 `AutoJsJvmEntry` 介面的進入點類別後點擊執行 (見下方「使用範例」). 目前宿主會把原始碼統一命名為 `Main.kt`, 進入點類別簡單名固定為 `Main`; 可選攜帶普通 ASCII 套件名與 import 陳述式.
 - **出錯了看哪裡** — 編譯失敗時主控台會顯示 K2 診斷與行列位置; 缺 import、型別不匹配、未實作進入點介面、套件名與請求不符四類常見錯誤的雙語講解見 [samples/errors](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime/tree/main/samples/errors). 執行期失敗只給出穩定錯誤碼 (如 `JVM_SOURCE_COMPILE_FAILED`、`JVM_SOURCE_TIMEOUT`), 不洩漏內部路徑.
 

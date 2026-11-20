@@ -70,7 +70,7 @@ AutoJs6 Kotlin Runtime プラグインを使うと, AutoJs6 で単一ファイ�
 ******
 
 - **インストール** — [Releases](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime/releases) から APK をダウンロードしてインストールするか, 下記「ビルド」節に従ってローカルビルドします. 注意: プラグインは AutoJs6 と同一証明書で署名されている必要があります. GitHub Actions が生成する一時証明書の debug APK はビルド確認専用で, 実機統合には使えません. ホスト AutoJs6 のバージョンコードは 5276 以上が必要です.
-- **有効化** — JVM ソース実行は現在 AutoJs6 の実験的機能です: ホストで実験スイッチを有効にし, Kotlin 言語のコンパイラコンポーネントとして本プラグインを明示的に選択してください. 未設定の場合, 実行時にそれぞれ安定エラーコード `JVM_SOURCE_EXPERIMENT_DISABLED` / `JVM_SOURCE_PROVIDER_NOT_SELECTED` が表示されます.
+- **有効化** — スイッチの有効化や手動での選択は不要です: AutoJs6 が `.kt` ファイルを実行するとき, 利用可能な Kotlin コンパイラコンポーネントが 1 つ (本プラグイン) だけインストールされていれば自動的に選択されます. 利用可能な Kotlin コンパイラコンポーネントが複数インストールされている場合は自動選択されず, 実行時にエラーコード `JVM_SOURCE_PROVIDER_NOT_SELECTED` が表示されます. 本プラグインだけを残せば解消します.
 - **実行** — AutoJs6 エディタで `.kt` ファイルを新規作成し, `AutoJsJvmEntry` インターフェースを実装したエントリクラスを書いて実行をタップします (下記の使用例参照). 現在のホストはソース名を `Main.kt` に正規化し, エントリの単純名は `Main` に固定されます. 通常の ASCII パッケージと import 文は任意です.
 - **トラブルシューティング** — コンパイル失敗時はコンソールに K2 診断と行/列位置が表示されます. よくある 4 つのエラー (import 不足, 型不一致, エントリインターフェース未実装, パッケージ不一致) の二言語解説は [samples/errors](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime/tree/main/samples/errors) にあります. 実行時の失敗は安定エラーコード (`JVM_SOURCE_COMPILE_FAILED`, `JVM_SOURCE_TIMEOUT` など) のみを表示し, 内部パスは漏らしません.
 

@@ -159,7 +159,7 @@ class Main : AutoJsJvmEntry {
 
 # v0.7.4
 
-###### 2026/12/03
+###### 2026/12/04
 
 * `優化` 插件中心中新增使用說明, 分為開始使用, 主要功能, 在腳本中使用, 運行要求與常見問題五部分
 * `優化` 指向 autojs6.com 的連結改為 GitHub 上的地址 (該域名將於 2027 年 3 月到期)
@@ -201,7 +201,7 @@ Release 構建:
 .\gradlew.bat :app:assembleRelease --offline
 ```
 
-構建參數集中於 `version.properties`: 目前版本 0.7.4 (build 54), minSdk 26, targetSdk 37.
+構建參數集中於 `version.properties`: 目前版本 0.7.4 (build 55), minSdk 26, targetSdk 37.
 
 Release/debug APK 必須與 AutoJs6 同證書簽名才能被宿主接受; 本地簽名材料位於被版本控制忽略的 `sign.properties` 與 `app/sm003.jks`. 完整門禁命令與發佈流程見 [RELEASE_CHECKLIST](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime/blob/main/docs/RELEASE_CHECKLIST.md).
 

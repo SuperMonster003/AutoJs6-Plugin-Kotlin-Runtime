@@ -159,7 +159,7 @@ class Main : AutoJsJvmEntry {
 
 # v0.7.4
 
-###### 2026/12/03
+###### 2026/12/04
 
 * `تحسين` إضافة تعليمات الاستخدام إلى مركز الإضافات في خمسة أقسام: البدء, والميزات الرئيسية, والاستخدام في السكربتات, والمتطلبات, والأسئلة الشائعة
 * `تحسين` استبدال الروابط التي تشير إلى autojs6.com بعناوينها على GitHub (ينتهي النطاق في مارس 2027)
@@ -201,7 +201,7 @@ class Main : AutoJsJvmEntry {
 .\gradlew.bat :app:assembleRelease --offline
 ```
 
-تتركز معاملات البناء في `version.properties`: الإصدار الحالي 0.7.4 (build 54)، minSdk 26، targetSdk 37.
+تتركز معاملات البناء في `version.properties`: الإصدار الحالي 0.7.4 (build 55)، minSdk 26، targetSdk 37.
 
 يجب توقيع APK بنسختي release/debug بنفس شهادة AutoJs6 ليقبلها المضيف؛ وتوجد مواد التوقيع المحلية في `sign.properties` و `app/sm003.jks` المتجاهلين من نظام التحكم بالإصدارات. انظر [RELEASE_CHECKLIST](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime/blob/main/docs/RELEASE_CHECKLIST.md) لأوامر البوابات وسير الإصدار كاملة.
 

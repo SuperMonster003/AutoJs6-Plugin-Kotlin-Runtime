@@ -159,7 +159,7 @@ class Main : AutoJsJvmEntry {
 
 # v0.7.4
 
-###### 2026/12/03
+###### 2026/12/04
 
 * `改善` プラグインセンターに使い方の説明を追加 (はじめに, 主な機能, スクリプトでの使い方, 動作要件, よくある質問の 5 部構成)
 * `改善` autojs6.com へのリンクを GitHub 上のアドレスに変更 (このドメインは 2027 年 3 月で期限切れ)
@@ -201,7 +201,7 @@ Release ビルド:
 .\gradlew.bat :app:assembleRelease --offline
 ```
 
-ビルドパラメータは `version.properties` に集約: 現在のバージョン 0.7.4 (build 54), minSdk 26, targetSdk 37.
+ビルドパラメータは `version.properties` に集約: 現在のバージョン 0.7.4 (build 55), minSdk 26, targetSdk 37.
 
 Release/debug APK はホストに受け入れられるために AutoJs6 と同一証明書での署名が必須です. ローカル署名素材はバージョン管理対象外の `sign.properties` と `app/sm003.jks` にあります. ゲートコマンドとリリース手順の全容は [RELEASE_CHECKLIST](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime/blob/main/docs/RELEASE_CHECKLIST.md) を参照.
 

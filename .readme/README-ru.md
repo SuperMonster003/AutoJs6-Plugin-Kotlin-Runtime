@@ -159,7 +159,7 @@ class Main : AutoJsJvmEntry {
 
 # v0.7.4
 
-###### 2026/12/03
+###### 2026/12/04
 
 * `Улучшение` В центр плагинов добавлена инструкция из пяти частей: начало работы, основные возможности, использование в скриптах, требования и частые вопросы
 * `Улучшение` Ссылки на autojs6.com заменены адресами на GitHub (срок регистрации домена истекает в марте 2027 года)
@@ -201,7 +201,7 @@ Release-сборка:
 .\gradlew.bat :app:assembleRelease --offline
 ```
 
-Параметры сборки централизованы в `version.properties`: текущая версия 0.7.4 (build 54), minSdk 26, targetSdk 37.
+Параметры сборки централизованы в `version.properties`: текущая версия 0.7.4 (build 55), minSdk 26, targetSdk 37.
 
 Release/debug APK должны быть подписаны тем же сертификатом, что и AutoJs6, чтобы хост их принял; локальные материалы подписи находятся в игнорируемых системой контроля версий `sign.properties` и `app/sm003.jks`. Полные команды контроля и процесс выпуска см. в [RELEASE_CHECKLIST](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime/blob/main/docs/RELEASE_CHECKLIST.md).
 

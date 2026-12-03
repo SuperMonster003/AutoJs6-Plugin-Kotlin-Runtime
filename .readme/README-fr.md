@@ -159,7 +159,7 @@ Le plugin est conçu en refus par défaut ; les restrictions suivantes sont touj
 
 # v0.7.4
 
-###### 2026/12/03
+###### 2026/12/04
 
 * `Amélioration` Ajout d'instructions affichées dans le Centre des plugins en cinq parties: prise en main, fonctionnalités principales, utilisation dans les scripts, prérequis et questions fréquentes
 * `Amélioration` Remplacement des liens vers autojs6.com par leurs adresses GitHub (ce domaine expire en mars 2027)
@@ -201,7 +201,7 @@ Build release:
 .\gradlew.bat :app:assembleRelease --offline
 ```
 
-Les paramètres de build sont centralisés dans `version.properties` : version actuelle 0.7.4 (build 54), minSdk 26, targetSdk 37.
+Les paramètres de build sont centralisés dans `version.properties` : version actuelle 0.7.4 (build 55), minSdk 26, targetSdk 37.
 
 Les APK release/debug doivent être signés avec le même certificat qu'AutoJs6 pour être acceptés par l'hôte ; le matériel de signature local réside dans `sign.properties` et `app/sm003.jks`, ignorés par le contrôle de version. Voir [RELEASE_CHECKLIST](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime/blob/main/docs/RELEASE_CHECKLIST.md) pour les commandes de contrôle et le flux de publication.
 

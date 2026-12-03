@@ -157,6 +157,13 @@ The plugin is designed deny-by-default; the following restrictions are always in
 
 ******
 
+# v0.7.4
+
+###### 2026/12/03
+
+* `Improvement` Added instructions shown in Plugin Center in five parts: getting started, main features, using it in scripts, requirements and FAQ
+* `Improvement` Updated the links to autojs6.com to their GitHub addresses (the domain expires in March 2027)
+
 # v0.7.3
 
 ###### 2026/10/05
@@ -171,13 +178,6 @@ The plugin is designed deny-by-default; the following restrictions are always in
 
 * `Fix` SDK XML v4 parsing warnings with AGP 9.1 and APK native alignment checks incorrectly triggered by JVM unit-test assembly tasks, using shared build plugins 1.8.3
 * `Improvement` Raise compileSdk and targetSdk to 37 (Android 17); the plugin's behavior does not depend on the new target
-
-# v0.7.1
-
-###### 2026/09/13
-
-* `Fix` The plugin center can activate a newly installed provider through a protected entry; displayed metadata follows the installed package
-* `Improvement` Host activation, plugin metadata, localized documentation and signed release collection follow the common plugin conventions
 
 ##### For more release history, see
 
@@ -201,7 +201,7 @@ Release build:
 .\gradlew.bat :app:assembleRelease --offline
 ```
 
-Build parameters are centralized in `version.properties`: current version 0.7.3-m10 (build 32), minSdk 26, targetSdk 37.
+Build parameters are centralized in `version.properties`: current version 0.7.4 (build 54), minSdk 26, targetSdk 37.
 
 Release/debug APKs must be signed with the same certificate as AutoJs6 to be accepted by the host; local signing material lives in the version-control-ignored `sign.properties` and `app/sm003.jks`. See [RELEASE_CHECKLIST](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime/blob/main/docs/RELEASE_CHECKLIST.md) for the full gate commands and release flow.
 

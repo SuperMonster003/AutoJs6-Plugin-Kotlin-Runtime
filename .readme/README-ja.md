@@ -157,6 +157,13 @@ class Main : AutoJsJvmEntry {
 
 ******
 
+# v0.7.4
+
+###### 2026/12/03
+
+* `改善` プラグインセンターに使い方の説明を追加 (はじめに, 主な機能, スクリプトでの使い方, 動作要件, よくある質問の 5 部構成)
+* `改善` autojs6.com へのリンクを GitHub 上のアドレスに変更 (このドメインは 2027 年 3 月で期限切れ)
+
 # v0.7.3
 
 ###### 2026/10/05
@@ -171,13 +178,6 @@ class Main : AutoJsJvmEntry {
 
 * `修正` 共有ビルドプラグイン 1.8.3 により, AGP 9.1 での SDK XML v4 解析警告と, JVM 単体テストの組み立て時に APK ネイティブライブラリのアラインメント検証が誤って実行される問題
 * `改善` compileSdk と targetSdk を 37 (Android 17) に引き上げ, プラグインの動作は新しいターゲットの影響を受けない
-
-# v0.7.1
-
-###### 2026/09/13
-
-* `修正` プラグインセンターから保護された入口を通じて新規インストールを有効化でき, メタデータはインストール済みパッケージに追従
-* `改善` ホストからの有効化, メタデータ, 多言語文書および署名済み APK の収集を共通規約に統一
 
 ##### さらに詳しい履歴はこちら
 
@@ -201,7 +201,7 @@ Release ビルド:
 .\gradlew.bat :app:assembleRelease --offline
 ```
 
-ビルドパラメータは `version.properties` に集約: 現在のバージョン 0.7.3-m10 (build 32), minSdk 26, targetSdk 37.
+ビルドパラメータは `version.properties` に集約: 現在のバージョン 0.7.4 (build 54), minSdk 26, targetSdk 37.
 
 Release/debug APK はホストに受け入れられるために AutoJs6 と同一証明書での署名が必須です. ローカル署名素材はバージョン管理対象外の `sign.properties` と `app/sm003.jks` にあります. ゲートコマンドとリリース手順の全容は [RELEASE_CHECKLIST](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime/blob/main/docs/RELEASE_CHECKLIST.md) を参照.
 

@@ -157,6 +157,13 @@ class Main : AutoJsJvmEntry {
 
 ******
 
+# v0.7.4
+
+###### 2026/12/03
+
+* `優化` 外掛中心中新增使用說明, 分為開始使用, 主要功能, 在指令碼中使用, 執行需求與常見問題五部分
+* `優化` 指向 autojs6.com 的連結改為 GitHub 上的網址 (該網域將於 2027 年 3 月到期)
+
 # v0.7.3
 
 ###### 2026/10/05
@@ -171,13 +178,6 @@ class Main : AutoJsJvmEntry {
 
 * `修復` AGP 9.1 建置時的 SDK XML v4 解析警告及 JVM 單元測試組裝工作誤觸發 APK 原生程式庫對齊檢查的問題 (共用建置外掛 1.8.3)
 * `優化` 將 compileSdk 與 targetSdk 提升到 37 (Android 17), 外掛程式行為不受新目標版本影響
-
-# v0.7.1
-
-###### 2026/09/13
-
-* `修復` 外掛中心可透過受保護入口啟用新安裝的外掛, 顯示的中繼資料與實際安裝套件一致
-* `優化` 宿主啟用, 外掛中繼資料, 多語言文件與簽章發佈彙整遵循統一外掛規範
 
 ##### 更多發行歷史可參閱
 
@@ -201,7 +201,7 @@ Release 建置:
 .\gradlew.bat :app:assembleRelease --offline
 ```
 
-建置參數集中於 `version.properties`: 目前版本 0.7.3-m10 (build 32), minSdk 26, targetSdk 37.
+建置參數集中於 `version.properties`: 目前版本 0.7.4 (build 54), minSdk 26, targetSdk 37.
 
 Release/debug APK 必須與 AutoJs6 同憑證簽章才能被宿主接受; 本地簽章材料位於被版本控制忽略的 `sign.properties` 與 `app/sm003.jks`. 完整門禁命令與發佈流程見 [RELEASE_CHECKLIST](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime/blob/main/docs/RELEASE_CHECKLIST.md).
 

@@ -230,7 +230,7 @@ app/src/main/res/values*/strings.xml
 
 ******
 
-- وثائق AutoJs6: https://docs.autojs6.com
+- وثائق AutoJs6: https://supermonster003.github.io/AutoJs6-Documentation
 - الصفحة الرئيسية لمشروع AutoJs6: https://github.com/SuperMonster003/AutoJs6
 - الإضافة الشقيقة Java Runtime: https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime
 - مشروع Kotlin الرسمي: https://github.com/JetBrains/kotlin

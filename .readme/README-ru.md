@@ -230,7 +230,7 @@ app/src/main/res/values*/strings.xml
 
 ******
 
-- Документация AutoJs6: https://docs.autojs6.com
+- Документация AutoJs6: https://supermonster003.github.io/AutoJs6-Documentation
 - Домашняя страница проекта AutoJs6: https://github.com/SuperMonster003/AutoJs6
 - Родственный плагин Java Runtime: https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime
 - Официальный проект Kotlin: https://github.com/JetBrains/kotlin

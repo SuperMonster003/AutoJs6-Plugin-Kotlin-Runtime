@@ -72,4 +72,4 @@ The run went over its time limit (30 seconds by default, compilation included). 
 
 The first means this plugin is turned off in the Plugin Center; enable it again. The second means this plugin and AutoJs6 have different signatures; make sure both come from the same release source.
 
-See [AutoJs6 documentation > Kotlin Runtime](https://docs.autojs6.com/#/kotlinRuntime) for every method of `context`, and the [project homepage](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime) for more information.
+See [AutoJs6 documentation > Kotlin Runtime](https://supermonster003.github.io/AutoJs6-Documentation/#/kotlinRuntime) for every method of `context`, and the [project homepage](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime) for more information.

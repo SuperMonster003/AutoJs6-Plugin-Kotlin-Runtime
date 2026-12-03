@@ -72,4 +72,4 @@ context.console().log("total = $total")
 
 الأول يعني أن هذه الإضافة متوقفة في مركز الإضافات, فأعد تفعيلها. والثاني يعني أن توقيعي هذه الإضافة و AutoJs6 مختلفان, فتأكد من أنهما من مصدر الإصدار نفسه.
 
-جميع دوال `context` في [وثائق AutoJs6 > Kotlin Runtime](https://docs.autojs6.com/#/kotlinRuntime), ومعلومات أخرى في [صفحة المشروع](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime).
+جميع دوال `context` في [وثائق AutoJs6 > Kotlin Runtime](https://supermonster003.github.io/AutoJs6-Documentation/#/kotlinRuntime), ومعلومات أخرى في [صفحة المشروع](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime).

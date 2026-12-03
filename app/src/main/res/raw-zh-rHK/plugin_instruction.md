@@ -72,4 +72,4 @@ context.console().log("total = $total")
 
 前者表示本插件在插件中心被關閉, 請重新啟用; 後者表示本插件與 AutoJs6 的簽名不同, 請確認兩者來自同一發佈來源.
 
-`context` 的全部方法見 [AutoJs6 文檔 > Kotlin 運行時 (Kotlin Runtime)](https://docs.autojs6.com/#/kotlinRuntime), 其他信息見 [項目主頁](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime).
+`context` 的全部方法見 [AutoJs6 文檔 > Kotlin 運行時 (Kotlin Runtime)](https://supermonster003.github.io/AutoJs6-Documentation/#/kotlinRuntime), 其他信息見 [項目主頁](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime).

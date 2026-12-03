@@ -230,7 +230,7 @@ app/src/main/res/values*/strings.xml
 
 ******
 
-- AutoJs6 ドキュメント: https://docs.autojs6.com
+- AutoJs6 ドキュメント: https://supermonster003.github.io/AutoJs6-Documentation
 - AutoJs6 プロジェクトホーム: https://github.com/SuperMonster003/AutoJs6
 - 姉妹プラグイン Java Runtime: https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime
 - Kotlin 公式プロジェクト: https://github.com/JetBrains/kotlin

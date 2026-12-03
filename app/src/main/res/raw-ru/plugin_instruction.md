@@ -72,4 +72,4 @@ context.console().log("total = $total")
 
 Первый код означает, что плагин выключен в Центре плагинов; включите его снова. Второй означает, что у плагина и AutoJs6 разные подписи; убедитесь, что оба получены из одного источника выпуска.
 
-Все методы `context` описаны в [документации AutoJs6 > Kotlin Runtime](https://docs.autojs6.com/#/kotlinRuntime), другие сведения есть на [странице проекта](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime).
+Все методы `context` описаны в [документации AutoJs6 > Kotlin Runtime](https://supermonster003.github.io/AutoJs6-Documentation/#/kotlinRuntime), другие сведения есть на [странице проекта](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime).

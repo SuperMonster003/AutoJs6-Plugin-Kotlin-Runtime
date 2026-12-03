@@ -72,4 +72,4 @@ context.console().log("total = $total")
 
 앞의 것은 이 플러그인이 플러그인 센터에서 꺼져 있다는 뜻이므로 다시 활성화하세요. 뒤의 것은 이 플러그인과 AutoJs6의 서명이 다르다는 뜻이므로 둘이 같은 배포처에서 받은 것인지 확인하세요.
 
-`context`의 모든 메서드는 [AutoJs6 문서 > Kotlin Runtime](https://docs.autojs6.com/#/kotlinRuntime)에서, 그 밖의 정보는 [프로젝트 페이지](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime)에서 확인하세요.
+`context`의 모든 메서드는 [AutoJs6 문서 > Kotlin Runtime](https://supermonster003.github.io/AutoJs6-Documentation/#/kotlinRuntime)에서, 그 밖의 정보는 [프로젝트 페이지](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime)에서 확인하세요.

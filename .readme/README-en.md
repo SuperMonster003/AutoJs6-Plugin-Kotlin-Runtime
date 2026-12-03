@@ -230,7 +230,7 @@ The [original artwork](https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-
 
 ******
 
-- AutoJs6 documentation: https://docs.autojs6.com
+- AutoJs6 documentation: https://supermonster003.github.io/AutoJs6-Documentation
 - AutoJs6 project home: https://github.com/SuperMonster003/AutoJs6
 - Sister plugin Java Runtime: https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime
 - Kotlin official project: https://github.com/JetBrains/kotlin
